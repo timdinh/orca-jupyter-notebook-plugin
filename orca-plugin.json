@@ -3,9 +3,35 @@
   "execution": "sandboxed-ui",
   "id": "jupyter-notebook",
   "name": "Jupyter Notebook",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Jupyter Notebook (.ipynb) custom cell editor and syntax highlighting for Orca.",
+  "author": {
+    "name": "timdinh",
+    "url": "https://github.com/timdinh"
+  },
+  "repository": "https://github.com/timdinh/orca-jupyter-notebook-plugin",
   "license": "MIT",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Jupyter Notebook editor in Orca displaying a rendered Markdown header, syntax-highlighted Python cell, and an inline SVG throughput chart"
+  },
+  "screenshots": [
+    {
+      "path": "images/notebook-tables-charts.png",
+      "alt": "Two Python code cells showing a pandas HTML table output and an inline SVG latency comparison bar chart",
+      "caption": "HTML tables and inline SVG/image outputs"
+    },
+    {
+      "path": "images/notebook-outputs.png",
+      "alt": "Code cells rendering ANSI-colored pytest output, syntax-highlighted JSON, and a ValueError traceback",
+      "caption": "ANSI streams, JSON, and error tracebacks"
+    },
+    {
+      "path": "images/notebook-markdown.png",
+      "alt": "A rendered Markdown cell with a blockquote, task checklist, table, and fenced Python block above a stderr stream cell",
+      "caption": "Rich Markdown cells and stream output"
+    }
+  ],
   "engines": {
     "orca": ">=1.4.257"
   },
