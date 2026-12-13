@@ -1,0 +1,49 @@
+{
+  "manifestVersion": 2,
+  "execution": "sandboxed-ui",
+  "id": "jupyter-notebook",
+  "name": "Jupyter Notebook",
+  "version": "0.1.0",
+  "description": "Jupyter Notebook (.ipynb) custom cell editor and syntax highlighting for Orca.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.257"
+  },
+  "pluginApi": 1,
+  "capabilities": [],
+  "contributes": {
+    "syntaxes": [
+      {
+        "id": "ipynb",
+        "title": "Jupyter Notebook",
+        "scopeName": "source.ipynb",
+        "path": "syntaxes/ipynb.tmLanguage.json",
+        "configuration": "syntaxes/ipynb.language-configuration.json",
+        "extensions": [
+          ".ipynb"
+        ]
+      }
+    ],
+    "customEditors": [
+      {
+        "id": "notebook",
+        "title": "Notebook",
+        "extensions": [
+          ".ipynb"
+        ],
+        "entry": "editor/index.html",
+        "priority": "default",
+        "contentKind": "text",
+        "frame": "isolated"
+      }
+    ],
+    "newFiles": [
+      {
+        "id": "jupyter-notebook",
+        "title": "Jupyter Notebook",
+        "extension": ".ipynb",
+        "template": "templates/empty.ipynb"
+      }
+    ]
+  }
+}
